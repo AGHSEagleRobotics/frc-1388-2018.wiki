@@ -45,6 +45,8 @@ While there are no concrete answers to those questions, there are some best prac
 
 * Before you commit, you should always make sure your code builds, and you should always review your modifications.  When you review your changes, you will often find "temporary" changes to the code that you forgot to undo, typos, inaccurate comments, etc.  In some cases, you may need to commit a broken build to your personal development branch.  But do **not** commit or merge a broken build to the master branch, ever.  If you do, you'll be pushing your errors on anyone else who happens to pull in your broken code.
 
+* Once in a while, it's a good idea to merge updates in the master branch into your development branch.  That way, your development won't be too far out of sync with the master branch.  (Note, some methodologies refer to this as rebasing.  **In git, [rebasing](#rebasing) means something else.** See below.)
+
 * When you think you're ready to merge your changes back into the master branch, you should first test your changes.  Then merge the latest master branch into your branch.  Then test again.  Then, and only then, should you merge your branch back into the master branch.  While this might seem excessive, it will prevent merging your changes into master with someone else's changes that are incompatible with yours.
 
 * After you've merged your branch back into the master branch, you can leave your branch alone.  When you have a new task, you can create a new branch.  If later you really want to reuse the branch you've already merged back into the master branch, that's ok.  But if you do so, make sure you merge the latest master branch back into your branch, so you're starting fresh with all the latest updates.
@@ -72,11 +74,32 @@ Here are a couple example work flows that you might use.
 1. Merge your development branch back to the master branch
 1. Push to GitHub
 
+### Experimental development
+1. Switch to the master branch
+1. Pull from GitHub
+1. Create your development branch, and switch to it
+1. Do your work, committing when appropriate
+1. Test your changes
+
+Now let's say you decide not to merge your changes back to master.  What happens?  No worries.  Your experimental development branch can sit here indefinitely, and won't get in the way.  If you decide later to use these changes, just make sure to pick up where you left off.  You may want to start by merging the latest master branch changes if it's been a while since you've done so.
+
 ## Respect History
 
 There are a number of commands available in git that will allow you to change commit history.  For example, rebase.  Unless you're an advanced git user and know what you're doing, **_don't do it_**.  There are a couple schools of thought with regard to changing commit history.  But unless you know what you're doing, you can cause some real damage.  And even if you know what you're doing, changing history means that you're losing some amount of information which could be valuable later.
 
 ## Advanced concepts
+
+### Rebasing
+
+The term "rebase" in git does NOT mean the same thing as it does in some other version control systems.  Specifically:
+
+* The concept of rebasing in some contexts refers to updating a development branch with the latest changes in the mainline branch.  This is a good practice, as it keeps your development branch up to date with the latest changes.  You'll do that sooner or later anyway, so do it before the changes become challenging.
+
+* In git, the **rebase** command performs functions which typically re-write history.  While this can be a useful feature for advanced users, it can mess up your commit history if not used correctly, and in any case results in commit history which doesn't exactly match what happened in reality.  This should only be attempted by experienced users.
+
+### Git Book
+
+For those who really want to learn a lot about git, there's an online book called, conveniently enough, the [Git Book](https://git-scm.com/book/en/v2).
 
 ## See Also
 
