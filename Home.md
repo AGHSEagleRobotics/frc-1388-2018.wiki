@@ -2,5 +2,5 @@ This is the repository for the Eagle Robotics FRC1388 2018 robot code.
 
 ## Documentation
 * [Robot Wiring Map](https://docs.google.com/spreadsheets/d/1IkPvmWm2cbnlA7EGSfSFxUNlJLR6Emu4tTkakXjKiDQ/edit?usp=sharing)
-* Using Git - branching
+* [Using Git - branching](../Git-Branching)
 * [Resources](Resources)
