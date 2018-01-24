@@ -19,9 +19,17 @@ Branching provides a clean way to separate your work-in-progress from other deve
 
 Now, you could use your local master branch for your development, and only push it to GitHub when you're ready.  However, that limits what you can accomplish, and isn't an optimal workflow.  Instead, you should use separate development branches for your local work.  In the context of git, the ideal approach is to create a branch for each development task or feature, do your work there, then merge your changes back to master.  That way, you can have as many development branches as you need, and you can push your development-in-progress to GitHub without interfering with anyone else's work.
 
+## Branching in Git
+
+Git handles branching a bit differently that most [version control systems](https://en.wikipedia.org/wiki/Version_control).  While the concept and reasons for branching are the same, the mechanism is different - enough so that it warrants a brief discussion.
+
+In many VCS's, branching is accomplished by creating a copy of your project in the repository, which is tracked as a branch to facilitate merging changes back and forth.  You typically only retrieve one copy (branch) of your project from the repository to your working directory at a time.  When you want to merge changes, in either direction, you specify which files/folders you want to merge, as files are (usually) managed independently.
+
+Git is quite different.  In git, you branch and merge the entire repository at once.  In other words, any given view of the repository (different commits or branches, for instance) will only show you one copy of your project.  Thus, there's no option to branch or merge single files - it's all or nothing.  This is a rather different way of thinking than the way you handle branching and merging in other VCS's, and can be confusing when switching from one mindset to the other.  There's a learning curve, but once you're used to it, it's fairly easy to understand.  Git was intentionally designed this way:  a little less flexibility, but more simplicity and an efficient branching/merging mechanism.
+
 ## Mainline Model
 
-Branching can become complex and ugly without proper management.  There are a number of common models for managing branches.  One that's fairly straightforward is sometimes call the mainline model.  In that model, you have one main branch - such as "master" - which is your main code line.  When you want to develop a new feature or fix a bug, you branch off of master.  When you're done with that task, you merge back into master.  Your team can have many branches at any given time, and things shouldn't get too confusing.  In this model, the master branch will be your "official" branch, and should always be tested and good to go.
+Branching can become complex and ugly without proper management.  There are a number of common models for managing branches.  One that's fairly straightforward is sometimes call the mainline model.  In that model, you have one main branch - such as "master" - which is your main code line (sometimes also called "trunk", as in the trunk of a tree).  When you want to develop a new feature or fix a bug, you branch off of master.  When you're done with that task, you merge back into master.  Your team can have many branches at any given time, and things shouldn't get too confusing.  In this model, the master branch will be your "official" branch, and should always be tested and good to go.
 
 Here are some best practices when using the mainline model.  Note that these are guidelines, not hard rules; but unless you know what you're doing and have a good reason, it's best to follow these practices to keep things more manageable.
 
@@ -81,7 +89,7 @@ Here are a couple example work flows that you might use.
 1. Do your work, committing when appropriate
 1. Test your changes
 
-Now let's say you decide not to merge your changes back to master.  What happens?  No worries.  Your experimental development branch can sit here indefinitely, and won't get in the way.  If you decide later to use these changes, just make sure to pick up where you left off.  You may want to start by merging the latest master branch changes if it's been a while since you've done so.
+Now let's say you decide not to merge your changes back to master.  What happens?  No worries.  Your experimental development branch can sit here indefinitely, and won't get in the way.  If you decide later to use these changes, just pick up where you left off.  You may want to start by merging the latest master branch changes if it's been a while since you've done so.
 
 ## Respect History
 
