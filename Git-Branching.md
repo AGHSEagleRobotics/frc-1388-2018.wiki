@@ -85,7 +85,9 @@ Now let's say you decide not to merge your changes back to master.  What happens
 
 ## Respect History
 
-There are a number of commands available in git that will allow you to change commit history.  For example, rebase.  Unless you're an advanced git user and know what you're doing, **_don't do it_**.  There are a couple schools of thought with regard to changing commit history.  But unless you know what you're doing, you can cause some real damage.  And even if you know what you're doing, changing history means that you're losing some amount of information which could be valuable later.
+There are a number of commands available in git that will allow you to change commit history.  For example: rebase, reset.  Unless you're an advanced git user and know what you're doing, **_don't do it_**.  There are a couple schools of thought with regard to changing commit history.  But unless you know what you're doing, you can cause some real damage.  And even if you know what you're doing, changing history means that you're losing some amount of information which could be valuable later.
+
+In almost every case, you can "undo" or revert to an older version of code simply by copying the older code to your working directory and creating a new commit as usual.  That way, you'll keep a clear history of what happened.
 
 ## Advanced concepts
 
