@@ -16,7 +16,7 @@ The above description covers it at a high level, but here are a few more detaile
 
 * You will probably want to create a logging class, such as UsbLogging.  This class will contain a minimum of two methods, for example: openLog and printLog.  You'll need to open the log file when your robot code starts up, and you'll want a print function that's coordinated with it.  You may also want to add other functions later, but this is a good start.
 
-* The printLog method will print to the log file, but it can also still print to the console.  You get the best of both worlds.
+* The printLog method will print to the log file, but it can also still print to the console.  You get the best of both worlds, and the only change in your code (other than creating the logging class) is to use printLog instead of printf or println.
 
 * It's generally a good idea to print the date/time for each log entry.  For example:  
 `2018/01/29 12:34:56  Your text goes here.`  
