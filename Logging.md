@@ -42,6 +42,14 @@ Here are a few ideas:
 
 * Use your imagination!  But don't log a bunch of stuff just to be silly.  At some point, you'd be looking through your logs and not be able to find important info in the mess of silliness.
 
+## Advanced concepts
+
+### High speed data logging
+
+As mentioned, writing lines of text at full speed can create a very large log file.  This can make it hard to find the occasional event and error messages that are interspersed among lines of data.  One approach is to create separate log files for text and data.  For example, in addition to a printLog method, you might have a dataLog method which takes some set of data values, and writes them to a separate file.  That way, your high speed logging is in one file, and your text is in another file.  Assuming you timestamp all the data, you can correlate the two log files.
+
+To take it a step further, the data log doesn't necessarily need to be a text file.  If you want to invest the effort, you can write binary data to a log file.  This is often fixed-length records which include a timestamp and a list of data values, in raw binary format (e.g. 4-byte floats) instead of converting to text (human readable).  The data can be just a set of numbers, or it can include identifiers to tell you which number is which.  If the file is in a binary format, it will be significantly smaller.  However, you'll then need to create a PC program to decode the binary data into something you can read.  This is a common approach for embedded systems to save log memory size.  It's maybe not worth the hassle for FRC robots, though, given the amount of time spent logging and the size of common USB drives.
+
 ## Things that need to be verified
 
 If you have answers to these questions, please update this wiki!
