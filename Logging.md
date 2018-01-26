@@ -38,6 +38,8 @@ Here are a few ideas:
 
 * You can add log messages for driver station info, such as that provided by FMS - team color, match number (nice!), or any other match-specific information that you might find useful later.
 
+* Robot performance data.  This is a pretty wide-open area, and will depend a lot on your robot and the game.  As a simple example, consider that if your robot has encoders on the left and right wheels, you could log the left/right speed.  Then you could track the max speed of your robot, time spent moving/stopped, etc.  Data size is a consideration whenever logging performance data.  Logging in a periodic loop (50 times per second) will add up to a lot of data, but logging less frequently may not give you the resolution you want.
+
 * Use your imagination!  But don't log a bunch of stuff just to be silly.  At some point, you'd be looking through your logs and not be able to find important info in the mess of silliness.
 
 ## Things that need to be verified
