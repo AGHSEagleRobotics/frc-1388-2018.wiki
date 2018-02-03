@@ -6,6 +6,7 @@ This is the repository for the Eagle Robotics FRC1388 2018 robot code.
 * [Code Testing](Code-Testing)
 * [Sensor Calibration](Sensor-Calibration)
 * [Resources](Resources)
+* [Autonomous Scripting Language](Autonomous-Scripting-Language)
 
 ## Ideas
 * [Logging](Logging)
