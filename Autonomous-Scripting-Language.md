@@ -1,11 +1,13 @@
 Here are the commands we support in the 2018 Autonomous scripting language:
 
-* drived &lt;distance float value in inches. positive is forwards. negative is backwards&gt;
-* drivet &lt;time integer value in seconds.  positive is seconds forwards. negative is seconds backwards&gt;
-* turna &lt;angle integer in degrees. positive is clockwise. negative is anticlockwise&gt;
-* turnt &lt;time integer value in seconds. positive seconds is clockwise. negative is seconds anticlockwise&gt;
-* ele <bottom/switch/scale>
-* fork <open/close>
+| Command | Values              | Description                                                                            |
+| ------- |:-------------------:| :--------------------------------------------------------------------------------------|
+| drived  | float               | distance float value in inches. positive is forwards. negative is backwards            |
+| drivet  | integer             | time value in seconds.  positive is seconds forwards. negative is seconds backwards    |
+| turna   | integer             | angle in degrees. positive is clockwise. negative is anticlockwise                     |
+| turnt   | integer             | time value in seconds. positive is clockwise. negative is seconds anticlockwise        |
+| ele     | bottom/switch/scale | set the elevator to bottom, switch height, or scale height                             |
+| fork    | open/close          |  open or close the fork                                                                |
 <br>
 
 ### example #1:
