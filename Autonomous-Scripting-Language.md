@@ -7,7 +7,7 @@ Here are the commands we support in the 2018 Autonomous scripting language:
 | turna   | integer             | angle in degrees. positive is clockwise. negative is anticlockwise                     |
 | turnt   | integer             | time value in seconds. positive is clockwise. negative is seconds anticlockwise        |
 | ele     | bottom/switch/scale | set the elevator to bottom, switch height, or scale height                             |
-| fork    | open/close          |  open or close the fork                                                                |
+| block   | in/out              | in runs the intake in to get a block, out runs the intake out to place/output a block  |                                                              |
 <br>
 
 ### example #1:
