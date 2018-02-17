@@ -15,7 +15,7 @@ Here are the commands we support in the 2018 Autonomous scripting language:
 drived 100.5
 turna 90
 ele switch
-fork open
+block out
 ```
 
 ### example #2:
@@ -24,6 +24,6 @@ drivet 3
 turnt -3
 drivet 1
 ele switch
-fork open
+block out
 drived -10.5
 ```
