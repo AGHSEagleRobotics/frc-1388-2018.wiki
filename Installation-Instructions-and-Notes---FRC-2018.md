@@ -19,9 +19,9 @@
 
 [Motor Controller Libraries](#Motor_Controller_Libraries)
 
-6. [Update](#Install_the_FRC_Update)
+6. [Install CTRE Libraries](#Install_CTRE_Libraries)
 
-7. [Update](#Install_the_FRC_Update)
+7. [Install Mindsensor Libraries](#Install_Mindsensor_Libraries)
 
 
 ***
@@ -148,6 +148,8 @@
 
 <a name="Motor_Controller_Libraries"></a>
 ### Motor Controller Libraries
+
+<a name="Install_CTRE_Libraries"></a>
 6. Install CTRE Libraries (Talon SRX & Victor SPX)
 
    1. Run the CTRE framework installer ( CTRE Phoenix Framework v5.2.1.1.exe )
@@ -166,6 +168,7 @@
 
       6. Now exit all windows by clicking on "OK". Verify that the Javadoc has been installed by hovering over any of the Phoenix Framework API which should bring up a small window with information about the API's functionality, parameters, return. It also grants the ability to go to the API's source location. 
 
+<a name="Install_Mindsensor_Libraries"></a>
 7. Install Mindsensor Libraries
 
    1. Download here (updated libraries for 2018): http://mindsensors.com/largefiles/FIRST/mindsensors2018.zip
