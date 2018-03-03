@@ -110,7 +110,7 @@
 
    1. Make sure Eclipse is closed.
 
-   2. Open "FRCUpdateSuite_2018.0.0". Double click on the setup icon to launch the installer. 
+   2. Open "FRCUpdateSuite_2018.0.0". Double click on the setup icon to launch the installer. Location: https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599671-installing-the-frc-update-suite-all-languages
 
    3. The Update installer may prompt that .NET Framework 4.6.2 needs to be updated or installed. Follow prompts on-screen to complete the installation, including rebooting if requested. Then resume the installation of the NI FRC Update, restarting the installer if necessary.
 
