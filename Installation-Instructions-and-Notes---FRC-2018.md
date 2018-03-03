@@ -2,10 +2,11 @@
 
 ***
 ## Table of Contents
-[JAVA](#JAVA)
+**[JAVA](#JAVA)**
+
 1. [Install Java JDK](#Install_Java_JDK)
 
-[Eclipse](#Eclipse)
+**[Eclipse](#Eclipse)**
 
 2. [Install Eclipse Oxygen](#Install_Eclipse_Oxygen)
 
@@ -13,11 +14,11 @@
 
 4. [Configure Eclipse](#Configure_Eclipse)
 
-[FRC Software](#FRC_Software)
+**[FRC Software](#FRC_Software)**
 
 5. [Install the FRC Update](#Install_the_FRC_Update)
 
-[Motor Controller Libraries](#Motor_Controller_Libraries)
+**[Motor Controller Libraries](#Motor_Controller_Libraries)**
 
 6. [Install CTRE Libraries](#Install_CTRE_Libraries)
 
@@ -29,12 +30,14 @@
 <a name="JAVA"></a>
 ### JAVA
 <a name="Install_Java_JDK"></a>
+
 1. Install Java JDK (version jdk-8u162-windows-x64 but not Java 9!)
 
 <a name="Eclipse"></a>
 ### Eclipse
 
 <a name="Install_Eclipse_Oxygen"></a>
+
 2. Install Eclipse Oxygen (4.7)
 
    1. Extract Oxygen zip file
@@ -48,6 +51,7 @@
    5. Use the default workspace location and select ok
 
 <a name="Set_up_the_JDK_in_eclipse"></a>
+
 3. Set up the JDK in eclipse
    
    1. In Eclipse, Select Windows from the menu bar, then Preferences.
@@ -57,6 +61,7 @@
    3. Be sure that the installed JDK is selected (make sure the "Location" field includes jdk 8 or 1.8, the name field may be the same in either location). This will enable eclipse to build Java programs for the RoboRIO. Without this setting you will see error messages about the JRE path not being set correctly.
 
 <a name="Configure_Eclipse"></a>
+
 4. Configure Eclipse
 
    1. set the "Save automatically before build" setting.
@@ -100,6 +105,7 @@
 <a name="FRC_Software"></a>
 ### FRC Software (includes Driver Station / FRC Utilities / Shuffleboard )
 <a name="Install_the_FRC_Update"></a>
+
 5. Install the FRC Update (FRCUpdateSuite_2018.0.0)
 
    1. Make sure Eclipse is closed.
@@ -150,6 +156,7 @@
 ### Motor Controller Libraries
 
 <a name="Install_CTRE_Libraries"></a>
+
 6. Install CTRE Libraries (Talon SRX & Victor SPX)
 
    1. Run the CTRE framework installer ( CTRE Phoenix Framework v5.2.1.1.exe )
@@ -169,6 +176,7 @@
       6. Now exit all windows by clicking on "OK". Verify that the Javadoc has been installed by hovering over any of the Phoenix Framework API which should bring up a small window with information about the API's functionality, parameters, return. It also grants the ability to go to the API's source location. 
 
 <a name="Install_Mindsensor_Libraries"></a>
+
 7. Install Mindsensor Libraries
 
    1. Download here (updated libraries for 2018): http://mindsensors.com/largefiles/FIRST/mindsensors2018.zip
