@@ -148,7 +148,7 @@
 
    14. FRC 2018 Update Suite Licensing Wizard. 
 
-      1. Click "Activate", Click "Next", Click "Close"
+      1. Enter activation code: NB8Q-FNZG-G9KQ-W9FJ-WF68, Click "Activate", Click "Next", Click "Close"
 
       2. "You must restart your computer...". Click "Yes"
 
