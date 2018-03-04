@@ -106,11 +106,11 @@
 ### FRC Software (includes Driver Station / FRC Utilities / Shuffleboard )
 <a name="Install_the_FRC_Update"></a>
 
-5. Install the FRC Update (FRCUpdateSuite_2018.0.0)
+5. Install the FRC Update ( FRCUpdateSuite_2018.1.0.zip)
 
    1. Make sure Eclipse is closed.
 
-   2. Open "FRCUpdateSuite_2018.0.0". Double click on the setup icon to launch the installer. Location: https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599671-installing-the-frc-update-suite-all-languages
+   2. Open " FRCUpdateSuite_2018.1.0.zip". Double click on the setup icon to launch the installer. Location: https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599671-installing-the-frc-update-suite-all-languages
 
    3. The Update installer may prompt that .NET Framework 4.6.2 needs to be updated or installed. Follow prompts on-screen to complete the installation, including rebooting if requested. Then resume the installation of the NI FRC Update, restarting the installer if necessary.
 
@@ -148,7 +148,7 @@
 
    14. FRC 2018 Update Suite Licensing Wizard. 
 
-      1. Enter activation code: NB8Q-FNZG-G9KQ-W9FJ-WF68, Click "Activate", Click "Next", Click "Close"
+      1. Enter activation code(NB8Q-FNZG-G9KQ-W9FJ-WF68), Click "Activate", Click "Next", Click "Close"
 
       2. "You must restart your computer...". Click "Yes"
 
@@ -159,7 +159,7 @@
 
 6. Install CTRE Libraries (Talon SRX & Victor SPX)
 
-   1. Run the CTRE framework installer ( CTRE Phoenix Framework v5.2.1.1.exe )
+   1. Run the CTRE framework installer ( CTRE Phoenix Framework v5.2.1.1.exe ) Location: http://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources
 
    2. Add Javadoc if using Java
 
