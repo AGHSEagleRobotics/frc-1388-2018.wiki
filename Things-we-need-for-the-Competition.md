@@ -1,0 +1,13 @@
+# Items for Competition
+---
+- **Laptops (Yellow, Blue, Purple)**
+- USBs
+- Xbox Controllers
+- Ethernet Cable
+- USB Cable
+- ThiCC Case
+- **Chargers for Laptops**
+- **Development Board (Roborio)**
+- Spare Radio
+- Laptop Bags
+- Spare Robot Parts
