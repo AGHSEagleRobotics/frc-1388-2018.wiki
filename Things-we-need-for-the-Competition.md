@@ -2,10 +2,10 @@
 ---
 - **Laptops (Yellow, Blue, Purple)**
 - USBs
-- Xbox Controllers
+- **Xbox Controllers**
 - Ethernet Cable
 - USB Cable
-- ThiCC Case
+- Thicck Case
 - **Chargers for Laptops**
 - **Development Board (Roborio)**
 - Spare Radio
